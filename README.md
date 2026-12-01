@@ -1,14 +1,13 @@
-\#Belajar IT
+\# Belajar IT
 
 
 
-Haloo, nama saya Meryandi Andika Putra, Lulusan Rekayasa Sistem Komputer dari Universitas Bina Insan Lubuklinggau. saya belajar IT lagi karena semenjak lulus kuliah selama 1 tahun lebih saya tidak pernah melakukan kegiatan IT lagi, karena sibuk kerja. Saya belajar IT lagi karena saya berkeinginan berkerja, dibidang IT.
+Haloo, nama saya Meryandi Andika Putra, lulusan Rekayasa Sistem Komputer dari Universitas Bina Insan Lubuklinggau, Sumatera Selatan. Setelah lulus, saya berkerja di luar bidang IT. Sekarang saya belajar Kembali karena ingin berkarir di bidang IT.
 
 
 
-\##Yang sudah saya pelajari
+\## Yang sudah saya pelajari
 
-\-Terminal
-
-\-Git dan GitHub
+* Terminal
+* Git dan GitHub
 
